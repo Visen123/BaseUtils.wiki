@@ -27,7 +27,7 @@
  * @return
  */
 
-   public List<ItemEntity> getFolderImages(Floder floder)
+  public List<ItemEntity> getFolderImages(Floder floder)
 
 /**
  * 获得指定文件夹下的所有图片
