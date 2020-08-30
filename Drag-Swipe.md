@@ -50,8 +50,8 @@
 
 ### gridview拖拽和侧滑删除监听
 
-   @Override
-    protected OnItemMoveListener getItemMoveListener() {
+     @Override
+     protected OnItemMoveListener getItemMoveListener() {
         // 监听拖拽和侧滑删除，更新UI和数据源。
         return new OnItemMoveListener() {
             @Override
@@ -93,9 +93,9 @@
     }
 ## 如果需要设置某个按钮触摸就开始拖拽
 
-  //设置触摸监听
-  itemView.findViewById(R.id.iv_touch).setOnTouchListener(this);
- @Override
+     //设置触摸监听
+     itemView.findViewById(R.id.iv_touch).setOnTouchListener(this);
+      @Override
         public boolean onTouch(View v, MotionEvent event) {
             int action = event.getAction();
             switch (action) {
