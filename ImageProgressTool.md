@@ -4,13 +4,15 @@
      * @return
      */
    public static Bitmap getImage(String srcPath)
-/**
- * 图片按比例大小压缩方法（根据Bitmap图片压缩）
- * @param image
- * @return
- */
+
+   /**
+    * 图片按比例大小压缩方法（根据Bitmap图片压缩）
+    * @param image
+    * @return
+    */
 
  public static Bitmap comp(Bitmap image)
+
     /**
      * 质量压缩Bitmap返回字节数组
      * @param bitmap
@@ -19,10 +21,11 @@
      */
 
     public static byte[] compressImage2byte(Bitmap bitmap,int maxOptions)
-/**
- * 对Bitmap质量压缩
- * @param image
- * @return
- */
 
-public static Bitmap compressImage2Bitmap(Bitmap image)
+   /**
+    * 对Bitmap质量压缩
+    * @param image
+    * @return
+    */
+
+   public static Bitmap compressImage2Bitmap(Bitmap image)
