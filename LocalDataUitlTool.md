@@ -34,6 +34,7 @@
  * @param parentPath
  * @return
  */
+
    public String[] getImagesArray(String parentPath)
 
 /**
