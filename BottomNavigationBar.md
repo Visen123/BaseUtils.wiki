@@ -1,10 +1,11 @@
 # 布局
-  <com.yanyiyun.function.bottomnavigation.BottomNavigationBar
+
+       <com.yanyiyun.function.bottomnavigation.BottomNavigationBar
         android:id="@+id/bottom_bnv"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"/>
 
-    </com.yanyiyun.function.bottomnavigation.BottomNavigationBar>
+
 ## 用法
 ## 1. 初始化
 
