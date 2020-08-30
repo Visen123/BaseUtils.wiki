@@ -28,8 +28,8 @@
   public static Locale getCurrentLanguage()
 
    /**
-   * 安装apk
-     * @param fileName
+    * 安装apk
+    * @param fileName
     */
 
  public static void installAPK(Context context,String fileName)
