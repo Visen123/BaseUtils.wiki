@@ -1,4 +1,4 @@
-# 设置
+### 设置
 
        // 监听拖拽和侧滑删除，更新UI和数据源。
         list_smrv.setOnItemMoveListener(onItemMoveListener);
@@ -9,7 +9,7 @@
         list_smrv.setLongPressDragEnabled(true);
         //滑动删除，默认关闭。
         list_smrv.setItemViewSwipeEnabled(false);
-#  listview拖拽和侧滑删除监听
+###  listview拖拽和侧滑删除监听
 
     /**
      * 监听拖拽和侧滑删除，更新UI和数据源。
@@ -48,7 +48,7 @@
         }
     };
 
-## gridview拖拽和侧滑删除监听
+### gridview拖拽和侧滑删除监听
 
    @Override
     protected OnItemMoveListener getItemMoveListener() {
@@ -107,7 +107,7 @@
             }
             return false;
         }
-## # 手指状态发生变化监听
+### 手指状态发生变化监听
 
     /**
      * Item的拖拽/侧滑删除时，手指状态发生变化监听。
@@ -126,7 +126,7 @@
             }
         }
     };
-## 自定义拖拽和侧滑删除规则
+### 自定义拖拽和侧滑删除规则
 
         // 自定义拖拽控制参数。
         mRecyclerView.setOnItemMovementListener(mItemMovementListener);
