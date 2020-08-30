@@ -49,5 +49,7 @@ public class BannerLayoutActivity extends BaseActivity implements View.OnClickLi
     public void onBannerClick(int position, IBannerEntity bean) {
 
     }
-  onBannerShow回调方法，如果是加载网络图片则会回调这个方法去加载网络图片，本地图片不会回调。
-  onBannerClick回调方法，轮播图的点击事件通过这个回调方法实现.
+ 
+    onBannerShow回调方法，如果是加载网络图片则会回调这个方法去加载网络图片，本地图片不会回调。
+
+    onBannerClick回调方法，轮播图的点击事件通过这个回调方法实现.
