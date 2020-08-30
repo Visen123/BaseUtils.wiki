@@ -31,22 +31,25 @@
             return true;
         }
 
-        //侧滑删除
-        @Override
-        public void onItemDismiss(RecyclerView.ViewHolder srcHolder) {
+
+
+          //侧滑删除
+          @Override
+          public void onItemDismiss(RecyclerView.ViewHolder srcHolder) {
             int adapterPosition=srcHolder.getAdapterPosition();
             int position=adapterPosition-list_smrv.getHeaderItemCount();
 
             if(list_smrv.getHeaderItemCount()>0&&adapterPosition==0){
-//                list_smrv.removeHeaderView(mHeaderView);
+             // list_smrv.removeHeaderView(mHeaderView);
                 Toast.makeText(mContext, "HeaderView被删除。", Toast.LENGTH_SHORT).show();
             }else {
                 data.remove(position);
                 adapter.notifyDataSetChanged();
                 Toast.makeText(mContext, "现在的第" + position + "条被删除。", Toast.LENGTH_SHORT).show();
-            }
-        }
-    };
+              }
+          }
+      };
+
 
 ### gridview拖拽和侧滑删除监听
 
@@ -91,6 +94,7 @@
             }
         };
     }
+
 #### 如果需要设置某个按钮触摸就开始拖拽
 
          //设置触摸监听
