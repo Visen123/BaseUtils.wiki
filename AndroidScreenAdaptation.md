@@ -1,7 +1,7 @@
 # 1.初始化工具类
 ## (1.)创建自己的application继承Application
 
-public class App extends Application {
+    public class App extends Application {
     @Override
     public void onCreate() {
         super.onCreate();
@@ -9,15 +9,15 @@ public class App extends Application {
     }
 
 //旋转适配,如果应用屏幕固定了某个方向不旋转的话(比如qq和微信),下面可不写.
-    @Override
-    public void onConfigurationChanged(Configuration newConfig) {
+      @Override
+      public void onConfigurationChanged(Configuration newConfig) {
         super.onConfigurationChanged(newConfig);
         ScreenAdapterTools.getInstance().reset(this);
     }
 }
 ## (2.)在AndroidManifest.xml文件中声明使用你自己创建的application并且添加meta-data数据,例子上标明了这些数据的代表的意义
 
-<application
+       <application
         android:name=".App"
         .....
         <meta-data
@@ -39,7 +39,7 @@ DPI数值	        120	160	240	320	480	640
 # 2.开始使用
 ## (1.)在Activity中,找到setcontentview(R.layout.xxxxxx)
 
-public class MainActivity extends AppCompatActivity {
+    public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
 }
 ## (2.)在Fragment或recyclerview,listview或gridview,viewpager,自定义view等等等,只要能找到布局填充器
 
-public class TestFragment extends Fragment {
+    public class TestFragment extends Fragment {
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
         View view = inflater.inflate(R.layout.test_px, container, false);
@@ -63,6 +63,6 @@ public class TestFragment extends Fragment {
     }
 }  
 ### 注: 自定义view的话,在  ScreenAdapterTools.getInstance().loadView((ViewGroup) view);   外面包裹一层判断如下,不然在使用自定义view编写布局文件时预览xml会有问题!但不影响真机运行效果.
-        if (!isInEditMode()) {
+          if (!isInEditMode()) {
             ScreenAdapterTools.getInstance().loadView((ViewGroup) view);
-        }    
+          }    
