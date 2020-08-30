@@ -91,12 +91,12 @@
             }
         };
     }
-## 如果需要设置某个按钮触摸就开始拖拽
+#### 如果需要设置某个按钮触摸就开始拖拽
 
-     //设置触摸监听
-     itemView.findViewById(R.id.iv_touch).setOnTouchListener(this);
-      @Override
-        public boolean onTouch(View v, MotionEvent event) {
+         //设置触摸监听
+         itemView.findViewById(R.id.iv_touch).setOnTouchListener(this);
+         @Override
+         public boolean onTouch(View v, MotionEvent event) {
             int action = event.getAction();
             switch (action) {
                 case MotionEvent.ACTION_DOWN: {
