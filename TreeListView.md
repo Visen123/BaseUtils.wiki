@@ -91,16 +91,19 @@
 
 OrgBean中必须加入TreeNodeId、TreeNodePid、TreeNodeLabel注解。
 
-设置数据
- list_lv=findViewById(R.id.list_lv);
+## 设置数据
+
+       list_lv=findViewById(R.id.list_lv);
         try {
             mAdapter=new SimpleTreeListViewAdapter<OrgBean>(list_lv,mContext,data,0);
             list_lv.setAdapter(mAdapter);
         } catch (IllegalAccessException e) {
             e.printStackTrace();
         }
-适配器代码
-public class SimpleTreeListViewAdapter<T> extends TreeListViewAdapter<T> {
+
+## 适配器代码
+
+    public class SimpleTreeListViewAdapter<T> extends TreeListViewAdapter<T> {
 
     public SimpleTreeListViewAdapter(ListView tree, Context context, List<T> datas, int defaultExpandLevel)
             throws IllegalArgumentException, IllegalAccessException {
