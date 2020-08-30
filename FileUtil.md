@@ -7,10 +7,13 @@ FileUtil fileUtil=FileUtil.getInstance();
  * @param filter 文件管理器 可为null
  * @return
  */
- public List<File> getFieListByDirPath(String path, FileFilter filter)
+
+    public List<File> getFieListByDirPath(String path, FileFilter filter)
+
 /**
  * 获取当前文件夹的上层目录
  * @param path
  * @return
  */
-public String cutLastSegmentOfPath(String path)
+
+   public String cutLastSegmentOfPath(String path)
