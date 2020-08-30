@@ -1,13 +1,14 @@
 ## 用法
- //保留8位小数
- number_et.setFilters(new InputFilter[]{new DecimalNumberInputFilter(8)});
-过滤器列表
-全大写过滤器
-CapitalInputFilter filter=new CapitalInputFilter();
-小数点位数过滤器
-DecimalNumberInputFilter filter=new DecimalNumberInputFilter(8);
-限制输入长度过滤器
-LengthFilter filter=new LengthFilter(5);
+
+  //保留8位小数
+  number_et.setFilters(new InputFilter[]{new DecimalNumberInputFilter(8)});
+  过滤器列表
+  全大写过滤器
+  CapitalInputFilter filter=new CapitalInputFilter();
+  小数点位数过滤器
+  DecimalNumberInputFilter filter=new DecimalNumberInputFilter(8);
+  限制输入长度过滤器
+  LengthFilter filter=new LengthFilter(5);
 ## 限制最大最小值过滤器
 
     /**
