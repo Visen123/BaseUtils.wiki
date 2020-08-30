@@ -20,3 +20,4 @@
     */
 
     public String cutLastSegmentOfPath(String path)
+***
