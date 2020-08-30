@@ -1,5 +1,6 @@
 ### 获取对象
-   FileUtil fileUtil=FileUtil.getInstance();
+
+    FileUtil fileUtil=FileUtil.getInstance();
 
 ### 用法
 
@@ -20,4 +21,4 @@
     */
 
     public String cutLastSegmentOfPath(String path)
-***
+
